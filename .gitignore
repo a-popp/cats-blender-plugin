@@ -99,6 +99,7 @@ blendcache_*
 !.devin/hooks/
 !.devin/hooks/pre_tool_guard.py
 !.devin/guard-policy.json
+!.devin/mcp_config.json
 .devin/config.local.json
 .devin/mcp_config.local.json
 .env
